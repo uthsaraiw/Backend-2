@@ -65,7 +65,7 @@ const loginUser = async (req, res) => {
         });
     } catch (error) {
         res.status(500).json({
-            message: "Internal servver error"
+            message: "Internal servver error", error
         })
     }
 }
